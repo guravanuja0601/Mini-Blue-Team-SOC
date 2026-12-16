@@ -1,0 +1,15 @@
+<!-- Sanitized copies of the custom rules documented in the project report. -->
+<group name="local,windows,blue_team,">
+  <rule id="100100" level="5">
+    <if_sid>60601</if_sid>
+    <field name="win.system.providerName">^WazuhLab$</field>
+    <field name="win.system.eventID">^102$</field>
+    <description>Mini Blue Team - Custom Windows Test Event Detected</description>
+    <group>windows,custom_test,blue_team,</group>
+  </rule>
+  <rule id="100200" level="7">
+    <if_sid>67027</if_sid>
+    <description>Mini Blue Team - Windows Process Creation Detected</description>
+    <group>windows,process_creation,blue_team,</group>
+  </rule>
+</group>
