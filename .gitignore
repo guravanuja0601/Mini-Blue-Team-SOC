@@ -1,0 +1,21 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+secrets/
+credentials/
+# Virtual machine artifacts
+*.vdi
+*.vbox
+*.vbox-prev
+*.ova
+*.ovf
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
